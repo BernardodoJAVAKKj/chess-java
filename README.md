@@ -27,6 +27,40 @@ This is a chess game developed in Java, running in the terminal, focused on logi
 
 ---
 
+## 📥 Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/BernardodoJAVAKKj/chess-java.git
+```
+
+---
+
+### 2. Navigate to the project folder
+
+```bash
+cd chess-java
+```
+
+---
+
+### 3. Compile the project
+
+```bash
+javac -d bin src/org/example/**/*.java
+```
+
+---
+
+### 4. Run the game
+
+```bash
+java -cp bin org.example.Principal.Main
+```
+
+---
+
 ## 🎮 How to Play
 
 ### 1. Start the Game
